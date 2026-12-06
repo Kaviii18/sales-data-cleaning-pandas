@@ -24,8 +24,8 @@ Raw order data often contains duplicates, missing values, inconsistent formats a
 | Item | Details |
 |------|---------|
 | File | `ecommerce_orders.csv` |
-| Rows (raw) | [add number] |
-| Rows (cleaned) | [add number] |
+| Rows (raw) | 8090 |
+| Rows (cleaned) | 8090 |
 | Key columns | order_id, customer_id, customer, product, category, quantity, unit_price, discount, line_total, order_date |
 
 ## Cleaning Workflow
